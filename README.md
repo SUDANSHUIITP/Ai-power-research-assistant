@@ -492,3 +492,5 @@ npm run lint
 ## License
 
 This project is licensed under the terms of the repository license file.
+#   A i - p o w e r - r e s e a r c h - a s s i s t a n t  
+ 
